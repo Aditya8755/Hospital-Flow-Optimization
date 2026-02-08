@@ -1,0 +1,25 @@
+{
+    "hospital_id": "HOSP_A",
+    "db_config": {
+        "host": "localhost",
+        "user": "root",
+        "password": "Aditya@414",
+        "database": "hospital_a_db"
+    },
+    "kafka_config": {
+        "bootstrap_servers": [
+            "localhost:9092"
+        ],
+        "topic": "hospital_arrivals"
+    },
+    "query": "SELECT id, name, entered_at, urgency, scan_type, department FROM local_patients WHERE entered_at > %s",
+    "mapping": {
+        "id": "patient_id",
+        "name": "patient_name",
+        "entered_at": "arrival_time",
+        "urgency": "patient_type",
+        "scan_type": "modality",
+        "department": "department"
+    },
+    "poll_interval": 1
+}
