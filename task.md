@@ -12,3 +12,4 @@
 - [x] Implement Smart Triage (Urgency Sort & Direct Action)
 - [x] Move Charts to Analytics Tab
 - [x] Implement Patient Status (Waiting/With Doctor)
+- [x] Upload project to GitHub
